@@ -1,0 +1,34 @@
+.container{
+    margin-top: 80px;
+    box-shadow: 2px 2px 4px 6px rgb(243, 51, 51);
+    background-color: black;
+}
+p{
+    text-align: center;
+    background-color: aqua;
+}
+img{
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 2rem;
+    
+    
+}
+
+@media (min-width:600px){
+    img{
+        max-width: 300px;
+    }
+
+}
+
+.demo{
+    background-color: rgb(245, 237, 237);
+    border: 6px solid;
+    border-color: rgb(5, 5, 5);
+}
+
+body{
+    background-color: lightcyan;
+}

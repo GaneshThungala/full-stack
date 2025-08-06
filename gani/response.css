@@ -1,0 +1,16 @@
+.box{
+    height: 300px;
+    width: 400px;
+    background: url(levi.jpg);
+    background-repeat: no-repeat;
+    /* transition-property: width;
+    transition-duration: 5s;
+    transition-timing-function: ease;
+    transition-delay: 2s; */
+    transition: all 4s ease 0.2s;
+}
+
+.box:hover{
+    width: 400px;
+    transform: rotate(360deg);
+}
